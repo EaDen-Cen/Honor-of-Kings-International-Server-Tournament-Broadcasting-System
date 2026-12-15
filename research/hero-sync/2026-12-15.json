@@ -1,0 +1,877 @@
+{
+  "checkedAt": "2026-12-15T07:45:12.703Z",
+  "mode": "update",
+  "sources": {
+    "catalog": "https://wiki.bittopup.com/hok",
+    "officialEnglishPattern": "https://world.honorofkings.com/zlkdatasys/ip/hero/en/{campId}.html",
+    "officialChinesePattern": "https://world.honorofkings.com/zlkdatasys/ip/hero/zh-Hant/{campId}.html"
+  },
+  "remoteCount": 120,
+  "additions": [],
+  "metadataOverrides": [
+    {
+      "localId": 41,
+      "campId": 119,
+      "fields": {
+        "imageLink": "/heroesImg/sync-119-76cdaad2688edee3.png",
+        "campId": 119
+      }
+    },
+    {
+      "localId": 78,
+      "campId": 646,
+      "fields": {
+        "imageLink": "/heroesImg/sync-646-316ea583b8ae42be.png",
+        "campId": 646
+      }
+    }
+  ],
+  "manualReview": [
+    "No high-resolution official key art was detected for local hero #105 Flowborn (Mage); overlay will keep using the local icon fallback.",
+    "No high-resolution official key art was detected for local hero #106 Flowborn (Assassin); overlay will keep using the local icon fallback.",
+    "No high-resolution official key art was detected for local hero #107 Flowborn (Marksman); overlay will keep using the local icon fallback.",
+    "No high-resolution official key art was detected for local hero #108 Flowborn (Roamer); overlay will keep using the local icon fallback.",
+    "No high-resolution official key art was detected for local hero #116 Florentino; overlay will keep using the local icon fallback.",
+    "No high-resolution official key art was detected for local hero #117 Lorion; overlay will keep using the local icon fallback.",
+    "No high-resolution official key art was detected for local hero #115 Annette; overlay will keep using the local icon fallback.",
+    "Official HOK CAMP pick rate could not be parsed for 120 matched heroes; existing values were kept and will be retried later.",
+    "Local name differs from current catalog for #51: Zilong → Zilong Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #50: Mozi → Mozi Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #46: Zhuangzi → Zhuangzi Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #45: Liu Shan → Liu Shan Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #43: Wuyan → Wuyan Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #43 Wuyan: Jungling → Clash Lane. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #42: Sun Bin → Sun Bin Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #41: Dr Bian → Dr Bian Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #95: Mi Yue → Mi Yue Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #40: Lu Bu → Lu Bu Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #75: Dun → Dun Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #38 Dian Wei: Clash Lane → Jungling. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #37: Musashi → Musashi Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #67: Dharma → Dharma Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #67 Dharma: Jungling → Clash Lane. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #33: Xiang Yu → Xiang Yu Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #74: Sima Yi → Sima Yi Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #70: Luna → Luna Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #91: Liu Bang → Liu Bang Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #26: Mulan → Mulan Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #54: Mai Shiranui → Mai Shiranui Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #61: Ukyo Tachibana → Ukyo Tachibana Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #25: Arthur → Arthur Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #111: Lapulapu → Lapulapu Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #22: Zhang Fei → Zhang Fei Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #19: Kui → Kui Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #1 Yang Jian: Jungling → Clash Lane. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #85: Nezha → Nezha Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #85 Nezha: Jungling → Clash Lane. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #17: Athena → Athena Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #15: Donghuang → Donghuang Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #63: Da Qiao → Da Qiao Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #13: Kaizer → Kaizer Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #13 Kaizer: Jungling → Clash Lane. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #69: Shouyue → Shouyue Marksman /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #56: Menki → Menki Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #56 Menki: Clash Lane → Jungling. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #64: Biron → Biron Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #120: Dunshan → Dunshan Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #7: Sun Ce → Sun Ce Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #7 Sun Ce: Jungling → Clash Lane. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #79: Shangguan → Shangguan Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #87: Yao → Yao Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local lane differs from current auxiliary catalog for #87 Yao: Clash Lane → Jungling. Not auto-applied because lane metadata is not sourced from an authoritative tournament feed.",
+    "Local name differs from current catalog for #6: Lam → Lam Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #99: Sakeer → Sakeer Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #118: Devara → Devara Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #4: Ying → Ying Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #77: Heino → Heino Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #92: Dyadia → Dyadia Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #104: Flowborn (Tank) → Flowborn (Tank) Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #108: Flowborn (Roamer) → Flowborn (Roamer) Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #115: Annette → Annette Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Local name differs from current catalog for #78: Butterfly → Butterfly Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #51: Zilong → Zilong Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #50: Mozi → Mozi Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #46: Zhuangzi → Zhuangzi Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #45: Liu Shan → Liu Shan Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #43: Wuyan → Wuyan Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #42: Sun Bin → Sun Bin Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #41: Dr Bian → Dr Bian Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #95: Mi Yue → Mi Yue Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #40: Lu Bu → Lu Bu Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #75: Dun → Dun Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #37: Musashi → Musashi Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #67: Dharma → Dharma Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #33: Xiang Yu → Xiang Yu Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #74: Sima Yi → Sima Yi Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #70: Luna → Luna Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #91: Liu Bang → Liu Bang Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #26: Mulan → Mulan Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #54: Mai Shiranui → Mai Shiranui Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #61: Ukyo Tachibana → Ukyo Tachibana Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #25: Arthur → Arthur Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #111: Lapulapu → Lapulapu Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #22: Zhang Fei → Zhang Fei Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #19: Kui → Kui Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #85: Nezha → Nezha Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #17: Athena → Athena Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #15: Donghuang → Donghuang Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #63: Da Qiao → Da Qiao Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #13: Kaizer → Kaizer Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #69: Shouyue → Shouyue Marksman /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #56: Menki → Menki Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #64: Biron → Biron Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #120: Dunshan → Dunshan Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #7: Sun Ce → Sun Ce Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #79: Shangguan → Shangguan Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #87: Yao → Yao Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #6: Lam → Lam Assassin /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #99: Sakeer → Sakeer Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #118: Devara → Devara Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #4: Ying → Ying Fighter /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #77: Heino → Heino Mage /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #92: Dyadia → Dyadia Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #104: Flowborn (Tank) → Flowborn (Tank) Tank /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #108: Flowborn (Roamer) → Flowborn (Roamer) Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #115: Annette → Annette Support /, but the official page did not confirm it. No runtime rename was applied.",
+    "Name changed in catalog for local hero #78: Butterfly → Butterfly Fighter /, but the official page did not confirm it. No runtime rename was applied."
+  ],
+  "missingLocalWarnings": [],
+  "sourceChanges": [
+    {
+      "campId": 107,
+      "field": "englishName",
+      "before": "Zilong",
+      "after": "Zilong Fighter /"
+    },
+    {
+      "campId": 108,
+      "field": "englishName",
+      "before": "Mozi",
+      "after": "Mozi Mage /"
+    },
+    {
+      "campId": 113,
+      "field": "englishName",
+      "before": "Zhuangzi",
+      "after": "Zhuangzi Support /"
+    },
+    {
+      "campId": 114,
+      "field": "englishName",
+      "before": "Liu Shan",
+      "after": "Liu Shan Support /"
+    },
+    {
+      "campId": 117,
+      "field": "englishName",
+      "before": "Wuyan",
+      "after": "Wuyan Fighter /"
+    },
+    {
+      "campId": 118,
+      "field": "englishName",
+      "before": "Sun Bin",
+      "after": "Sun Bin Support /"
+    },
+    {
+      "campId": 119,
+      "field": "englishName",
+      "before": "Dr Bian",
+      "after": "Dr Bian Mage /"
+    },
+    {
+      "campId": 119,
+      "field": "imageUrl",
+      "before": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/YmpeG9H2.png",
+      "after": "https://camp.honorofkings.com/camp/admin/default/wNLuC8Jy.png"
+    },
+    {
+      "campId": 121,
+      "field": "englishName",
+      "before": "Mi Yue",
+      "after": "Mi Yue Mage /"
+    },
+    {
+      "campId": 123,
+      "field": "englishName",
+      "before": "Lu Bu",
+      "after": "Lu Bu Fighter /"
+    },
+    {
+      "campId": 126,
+      "field": "englishName",
+      "before": "Dun",
+      "after": "Dun Tank /"
+    },
+    {
+      "campId": 130,
+      "field": "englishName",
+      "before": "Musashi",
+      "after": "Musashi Fighter /"
+    },
+    {
+      "campId": 134,
+      "field": "englishName",
+      "before": "Dharma",
+      "after": "Dharma Fighter /"
+    },
+    {
+      "campId": 135,
+      "field": "englishName",
+      "before": "Xiang Yu",
+      "after": "Xiang Yu Tank /"
+    },
+    {
+      "campId": 137,
+      "field": "englishName",
+      "before": "Sima Yi",
+      "after": "Sima Yi Assassin /"
+    },
+    {
+      "campId": 146,
+      "field": "englishName",
+      "before": "Luna",
+      "after": "Luna Fighter /"
+    },
+    {
+      "campId": 149,
+      "field": "englishName",
+      "before": "Liu Bang",
+      "after": "Liu Bang Tank /"
+    },
+    {
+      "campId": 154,
+      "field": "englishName",
+      "before": "Mulan",
+      "after": "Mulan Fighter /"
+    },
+    {
+      "campId": 157,
+      "field": "englishName",
+      "before": "Mai Shiranui",
+      "after": "Mai Shiranui Assassin /"
+    },
+    {
+      "campId": 163,
+      "field": "englishName",
+      "before": "Ukyo Tachibana",
+      "after": "Ukyo Tachibana Assassin /"
+    },
+    {
+      "campId": 166,
+      "field": "englishName",
+      "before": "Arthur",
+      "after": "Arthur Fighter /"
+    },
+    {
+      "campId": 168,
+      "field": "englishName",
+      "before": "Lapulapu",
+      "after": "Lapulapu Support /"
+    },
+    {
+      "campId": 171,
+      "field": "englishName",
+      "before": "Zhang Fei",
+      "after": "Zhang Fei Support /"
+    },
+    {
+      "campId": 175,
+      "field": "englishName",
+      "before": "Kui",
+      "after": "Kui Support /"
+    },
+    {
+      "campId": 180,
+      "field": "englishName",
+      "before": "Nezha",
+      "after": "Nezha Fighter /"
+    },
+    {
+      "campId": 183,
+      "field": "englishName",
+      "before": "Athena",
+      "after": "Athena Fighter /"
+    },
+    {
+      "campId": 187,
+      "field": "englishName",
+      "before": "Donghuang",
+      "after": "Donghuang Support /"
+    },
+    {
+      "campId": 191,
+      "field": "englishName",
+      "before": "Da Qiao",
+      "after": "Da Qiao Support /"
+    },
+    {
+      "campId": 193,
+      "field": "englishName",
+      "before": "Kaizer",
+      "after": "Kaizer Fighter /"
+    },
+    {
+      "campId": 196,
+      "field": "englishName",
+      "before": "Shouyue",
+      "after": "Shouyue Marksman /"
+    },
+    {
+      "campId": 198,
+      "field": "englishName",
+      "before": "Menki",
+      "after": "Menki Fighter /"
+    },
+    {
+      "campId": 503,
+      "field": "englishName",
+      "before": "Biron",
+      "after": "Biron Fighter /"
+    },
+    {
+      "campId": 509,
+      "field": "englishName",
+      "before": "Dunshan",
+      "after": "Dunshan Support /"
+    },
+    {
+      "campId": 510,
+      "field": "englishName",
+      "before": "Sun Ce",
+      "after": "Sun Ce Fighter /"
+    },
+    {
+      "campId": 513,
+      "field": "englishName",
+      "before": "Shangguan",
+      "after": "Shangguan Mage /"
+    },
+    {
+      "campId": 522,
+      "field": "englishName",
+      "before": "Yao",
+      "after": "Yao Fighter /"
+    },
+    {
+      "campId": 528,
+      "field": "englishName",
+      "before": "Lam",
+      "after": "Lam Assassin /"
+    },
+    {
+      "campId": 534,
+      "field": "englishName",
+      "before": "Sakeer",
+      "after": "Sakeer Support /"
+    },
+    {
+      "campId": 537,
+      "field": "englishName",
+      "before": "Devara",
+      "after": "Devara Fighter /"
+    },
+    {
+      "campId": 538,
+      "field": "englishName",
+      "before": "Ying",
+      "after": "Ying Fighter /"
+    },
+    {
+      "campId": 563,
+      "field": "englishName",
+      "before": "Heino",
+      "after": "Heino Mage /"
+    },
+    {
+      "campId": 577,
+      "field": "englishName",
+      "before": "Dyadia",
+      "after": "Dyadia Support /"
+    },
+    {
+      "campId": 581,
+      "field": "englishName",
+      "before": "Flowborn (Tank)",
+      "after": "Flowborn (Tank) Tank /"
+    },
+    {
+      "campId": 585,
+      "field": "englishName",
+      "before": "Flowborn (Roamer)",
+      "after": "Flowborn (Roamer) Support /"
+    },
+    {
+      "campId": 640,
+      "field": "englishName",
+      "before": "Annette",
+      "after": "Annette Support /"
+    },
+    {
+      "campId": 646,
+      "field": "englishName",
+      "before": "Butterfly",
+      "after": "Butterfly Fighter /"
+    },
+    {
+      "campId": 646,
+      "field": "imageUrl",
+      "before": "https://camp.honorofkings.com/camp/admin/hero/head_128-128/FPq2P4ew.png",
+      "after": "https://camp.honorofkings.com/camp/admin/default/8RgEv87D.png"
+    }
+  ],
+  "localDifferences": [
+    {
+      "localId": 51,
+      "campId": 107,
+      "field": "englishName",
+      "localValue": "Zilong",
+      "remoteValue": "Zilong Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 50,
+      "campId": 108,
+      "field": "englishName",
+      "localValue": "Mozi",
+      "remoteValue": "Mozi Mage /",
+      "actionable": true
+    },
+    {
+      "localId": 46,
+      "campId": 113,
+      "field": "englishName",
+      "localValue": "Zhuangzi",
+      "remoteValue": "Zhuangzi Support /",
+      "actionable": true
+    },
+    {
+      "localId": 45,
+      "campId": 114,
+      "field": "englishName",
+      "localValue": "Liu Shan",
+      "remoteValue": "Liu Shan Support /",
+      "actionable": true
+    },
+    {
+      "localId": 43,
+      "campId": 117,
+      "field": "englishName",
+      "localValue": "Wuyan",
+      "remoteValue": "Wuyan Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 43,
+      "campId": 117,
+      "field": "occupation",
+      "localValue": "Jungling",
+      "remoteValue": "Clash Lane",
+      "actionable": false
+    },
+    {
+      "localId": 42,
+      "campId": 118,
+      "field": "englishName",
+      "localValue": "Sun Bin",
+      "remoteValue": "Sun Bin Support /",
+      "actionable": true
+    },
+    {
+      "localId": 41,
+      "campId": 119,
+      "field": "englishName",
+      "localValue": "Dr Bian",
+      "remoteValue": "Dr Bian Mage /",
+      "actionable": true
+    },
+    {
+      "localId": 95,
+      "campId": 121,
+      "field": "englishName",
+      "localValue": "Mi Yue",
+      "remoteValue": "Mi Yue Mage /",
+      "actionable": true
+    },
+    {
+      "localId": 40,
+      "campId": 123,
+      "field": "englishName",
+      "localValue": "Lu Bu",
+      "remoteValue": "Lu Bu Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 75,
+      "campId": 126,
+      "field": "englishName",
+      "localValue": "Dun",
+      "remoteValue": "Dun Tank /",
+      "actionable": true
+    },
+    {
+      "localId": 38,
+      "campId": 129,
+      "field": "occupation",
+      "localValue": "Clash Lane",
+      "remoteValue": "Jungling",
+      "actionable": false
+    },
+    {
+      "localId": 37,
+      "campId": 130,
+      "field": "englishName",
+      "localValue": "Musashi",
+      "remoteValue": "Musashi Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 67,
+      "campId": 134,
+      "field": "englishName",
+      "localValue": "Dharma",
+      "remoteValue": "Dharma Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 67,
+      "campId": 134,
+      "field": "occupation",
+      "localValue": "Jungling",
+      "remoteValue": "Clash Lane",
+      "actionable": false
+    },
+    {
+      "localId": 33,
+      "campId": 135,
+      "field": "englishName",
+      "localValue": "Xiang Yu",
+      "remoteValue": "Xiang Yu Tank /",
+      "actionable": true
+    },
+    {
+      "localId": 74,
+      "campId": 137,
+      "field": "englishName",
+      "localValue": "Sima Yi",
+      "remoteValue": "Sima Yi Assassin /",
+      "actionable": true
+    },
+    {
+      "localId": 70,
+      "campId": 146,
+      "field": "englishName",
+      "localValue": "Luna",
+      "remoteValue": "Luna Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 91,
+      "campId": 149,
+      "field": "englishName",
+      "localValue": "Liu Bang",
+      "remoteValue": "Liu Bang Tank /",
+      "actionable": true
+    },
+    {
+      "localId": 26,
+      "campId": 154,
+      "field": "englishName",
+      "localValue": "Mulan",
+      "remoteValue": "Mulan Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 54,
+      "campId": 157,
+      "field": "englishName",
+      "localValue": "Mai Shiranui",
+      "remoteValue": "Mai Shiranui Assassin /",
+      "actionable": true
+    },
+    {
+      "localId": 61,
+      "campId": 163,
+      "field": "englishName",
+      "localValue": "Ukyo Tachibana",
+      "remoteValue": "Ukyo Tachibana Assassin /",
+      "actionable": true
+    },
+    {
+      "localId": 25,
+      "campId": 166,
+      "field": "englishName",
+      "localValue": "Arthur",
+      "remoteValue": "Arthur Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 111,
+      "campId": 168,
+      "field": "englishName",
+      "localValue": "Lapulapu",
+      "remoteValue": "Lapulapu Support /",
+      "actionable": true
+    },
+    {
+      "localId": 22,
+      "campId": 171,
+      "field": "englishName",
+      "localValue": "Zhang Fei",
+      "remoteValue": "Zhang Fei Support /",
+      "actionable": true
+    },
+    {
+      "localId": 19,
+      "campId": 175,
+      "field": "englishName",
+      "localValue": "Kui",
+      "remoteValue": "Kui Support /",
+      "actionable": true
+    },
+    {
+      "localId": 1,
+      "campId": 178,
+      "field": "occupation",
+      "localValue": "Jungling",
+      "remoteValue": "Clash Lane",
+      "actionable": false
+    },
+    {
+      "localId": 85,
+      "campId": 180,
+      "field": "englishName",
+      "localValue": "Nezha",
+      "remoteValue": "Nezha Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 85,
+      "campId": 180,
+      "field": "occupation",
+      "localValue": "Jungling",
+      "remoteValue": "Clash Lane",
+      "actionable": false
+    },
+    {
+      "localId": 17,
+      "campId": 183,
+      "field": "englishName",
+      "localValue": "Athena",
+      "remoteValue": "Athena Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 15,
+      "campId": 187,
+      "field": "englishName",
+      "localValue": "Donghuang",
+      "remoteValue": "Donghuang Support /",
+      "actionable": true
+    },
+    {
+      "localId": 63,
+      "campId": 191,
+      "field": "englishName",
+      "localValue": "Da Qiao",
+      "remoteValue": "Da Qiao Support /",
+      "actionable": true
+    },
+    {
+      "localId": 13,
+      "campId": 193,
+      "field": "englishName",
+      "localValue": "Kaizer",
+      "remoteValue": "Kaizer Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 13,
+      "campId": 193,
+      "field": "occupation",
+      "localValue": "Jungling",
+      "remoteValue": "Clash Lane",
+      "actionable": false
+    },
+    {
+      "localId": 69,
+      "campId": 196,
+      "field": "englishName",
+      "localValue": "Shouyue",
+      "remoteValue": "Shouyue Marksman /",
+      "actionable": true
+    },
+    {
+      "localId": 56,
+      "campId": 198,
+      "field": "englishName",
+      "localValue": "Menki",
+      "remoteValue": "Menki Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 56,
+      "campId": 198,
+      "field": "occupation",
+      "localValue": "Clash Lane",
+      "remoteValue": "Jungling",
+      "actionable": false
+    },
+    {
+      "localId": 64,
+      "campId": 503,
+      "field": "englishName",
+      "localValue": "Biron",
+      "remoteValue": "Biron Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 120,
+      "campId": 509,
+      "field": "englishName",
+      "localValue": "Dunshan",
+      "remoteValue": "Dunshan Support /",
+      "actionable": true
+    },
+    {
+      "localId": 7,
+      "campId": 510,
+      "field": "englishName",
+      "localValue": "Sun Ce",
+      "remoteValue": "Sun Ce Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 7,
+      "campId": 510,
+      "field": "occupation",
+      "localValue": "Jungling",
+      "remoteValue": "Clash Lane",
+      "actionable": false
+    },
+    {
+      "localId": 79,
+      "campId": 513,
+      "field": "englishName",
+      "localValue": "Shangguan",
+      "remoteValue": "Shangguan Mage /",
+      "actionable": true
+    },
+    {
+      "localId": 87,
+      "campId": 522,
+      "field": "englishName",
+      "localValue": "Yao",
+      "remoteValue": "Yao Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 87,
+      "campId": 522,
+      "field": "occupation",
+      "localValue": "Clash Lane",
+      "remoteValue": "Jungling",
+      "actionable": false
+    },
+    {
+      "localId": 6,
+      "campId": 528,
+      "field": "englishName",
+      "localValue": "Lam",
+      "remoteValue": "Lam Assassin /",
+      "actionable": true
+    },
+    {
+      "localId": 99,
+      "campId": 534,
+      "field": "englishName",
+      "localValue": "Sakeer",
+      "remoteValue": "Sakeer Support /",
+      "actionable": true
+    },
+    {
+      "localId": 118,
+      "campId": 537,
+      "field": "englishName",
+      "localValue": "Devara",
+      "remoteValue": "Devara Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 4,
+      "campId": 538,
+      "field": "englishName",
+      "localValue": "Ying",
+      "remoteValue": "Ying Fighter /",
+      "actionable": true
+    },
+    {
+      "localId": 77,
+      "campId": 563,
+      "field": "englishName",
+      "localValue": "Heino",
+      "remoteValue": "Heino Mage /",
+      "actionable": true
+    },
+    {
+      "localId": 92,
+      "campId": 577,
+      "field": "englishName",
+      "localValue": "Dyadia",
+      "remoteValue": "Dyadia Support /",
+      "actionable": true
+    },
+    {
+      "localId": 104,
+      "campId": 581,
+      "field": "englishName",
+      "localValue": "Flowborn (Tank)",
+      "remoteValue": "Flowborn (Tank) Tank /",
+      "actionable": true
+    },
+    {
+      "localId": 108,
+      "campId": 585,
+      "field": "englishName",
+      "localValue": "Flowborn (Roamer)",
+      "remoteValue": "Flowborn (Roamer) Support /",
+      "actionable": true
+    },
+    {
+      "localId": 115,
+      "campId": 640,
+      "field": "englishName",
+      "localValue": "Annette",
+      "remoteValue": "Annette Support /",
+      "actionable": true
+    },
+    {
+      "localId": 78,
+      "campId": 646,
+      "field": "englishName",
+      "localValue": "Butterfly",
+      "remoteValue": "Butterfly Fighter /",
+      "actionable": true
+    }
+  ],
+  "assets": [
+    {
+      "heroId": 41,
+      "campId": 119,
+      "sourceUrl": "https://camp.honorofkings.com/camp/admin/default/wNLuC8Jy.png",
+      "localPath": "/heroesImg/sync-119-76cdaad2688edee3.png",
+      "sha256": "76cdaad2688edee396fc7c23323339177bfd8ac341d2912124a10ee7a36b8ba7",
+      "mime": "image/png",
+      "bytes": 35196
+    },
+    {
+      "heroId": 78,
+      "campId": 646,
+      "sourceUrl": "https://camp.honorofkings.com/camp/admin/default/8RgEv87D.png",
+      "localPath": "/heroesImg/sync-646-316ea583b8ae42be.png",
+      "sha256": "316ea583b8ae42beac4527d30e74c1987cd9156c7c54a0029f3093b8379ab270",
+      "mime": "image/png",
+      "bytes": 32655
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-09T20:50:14.580Z",
+  "checkedAt": "2026-12-15T07:45:12.703Z",
   "source": "https://wiki.bittopup.com/hok",
   "heroes": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "campId": 107,
-      "englishName": "Zilong",
+      "englishName": "Zilong Fighter /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/9xqbsAQC.png",
       "detailUrl": "https://wiki.bittopup.com/hok/107",
@@ -28,7 +28,7 @@
     },
     {
       "campId": 108,
-      "englishName": "Mozi",
+      "englishName": "Mozi Mage /",
       "occupation": "Mid Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/Za4OlJ6t.png",
       "detailUrl": "https://wiki.bittopup.com/hok/108",
@@ -68,7 +68,7 @@
     },
     {
       "campId": 113,
-      "englishName": "Zhuangzi",
+      "englishName": "Zhuangzi Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/UZC54GWu.png",
       "detailUrl": "https://wiki.bittopup.com/hok/113",
@@ -76,7 +76,7 @@
     },
     {
       "campId": 114,
-      "englishName": "Liu Shan",
+      "englishName": "Liu Shan Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/i8WMjP6d.png",
       "detailUrl": "https://wiki.bittopup.com/hok/114",
@@ -100,7 +100,7 @@
     },
     {
       "campId": 117,
-      "englishName": "Wuyan",
+      "englishName": "Wuyan Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/D1f9UN1O.png",
       "detailUrl": "https://wiki.bittopup.com/hok/117",
@@ -108,7 +108,7 @@
     },
     {
       "campId": 118,
-      "englishName": "Sun Bin",
+      "englishName": "Sun Bin Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/1zkBQ1l1.png",
       "detailUrl": "https://wiki.bittopup.com/hok/118",
@@ -116,9 +116,9 @@
     },
     {
       "campId": 119,
-      "englishName": "Dr Bian",
+      "englishName": "Dr Bian Mage /",
       "occupation": "Mid Lane",
-      "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/YmpeG9H2.png",
+      "imageUrl": "https://camp.honorofkings.com/camp/admin/default/wNLuC8Jy.png",
       "detailUrl": "https://wiki.bittopup.com/hok/119",
       "source": "bittopup"
     },
@@ -132,7 +132,7 @@
     },
     {
       "campId": 121,
-      "englishName": "Mi Yue",
+      "englishName": "Mi Yue Mage /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/eHvcCJb0.png",
       "detailUrl": "https://wiki.bittopup.com/hok/121",
@@ -140,7 +140,7 @@
     },
     {
       "campId": 123,
-      "englishName": "Lu Bu",
+      "englishName": "Lu Bu Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/dXLF2kE7.png",
       "detailUrl": "https://wiki.bittopup.com/hok/123",
@@ -164,7 +164,7 @@
     },
     {
       "campId": 126,
-      "englishName": "Dun",
+      "englishName": "Dun Tank /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/23rrkYYy.png",
       "detailUrl": "https://wiki.bittopup.com/hok/126",
@@ -196,7 +196,7 @@
     },
     {
       "campId": 130,
-      "englishName": "Musashi",
+      "englishName": "Musashi Fighter /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/jgvSlz3u.png",
       "detailUrl": "https://wiki.bittopup.com/hok/130",
@@ -228,7 +228,7 @@
     },
     {
       "campId": 134,
-      "englishName": "Dharma",
+      "englishName": "Dharma Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/9u997w0x.png",
       "detailUrl": "https://wiki.bittopup.com/hok/134",
@@ -236,7 +236,7 @@
     },
     {
       "campId": 135,
-      "englishName": "Xiang Yu",
+      "englishName": "Xiang Yu Tank /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/FLyy9J46.png",
       "detailUrl": "https://wiki.bittopup.com/hok/135",
@@ -244,7 +244,7 @@
     },
     {
       "campId": 137,
-      "englishName": "Sima Yi",
+      "englishName": "Sima Yi Assassin /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/sU3BsR6P.png",
       "detailUrl": "https://wiki.bittopup.com/hok/137",
@@ -292,7 +292,7 @@
     },
     {
       "campId": 146,
-      "englishName": "Luna",
+      "englishName": "Luna Fighter /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/hz3BqNue.png",
       "detailUrl": "https://wiki.bittopup.com/hok/146",
@@ -308,7 +308,7 @@
     },
     {
       "campId": 149,
-      "englishName": "Liu Bang",
+      "englishName": "Liu Bang Tank /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/bVHGeH45.png",
       "detailUrl": "https://wiki.bittopup.com/hok/149",
@@ -340,7 +340,7 @@
     },
     {
       "campId": 154,
-      "englishName": "Mulan",
+      "englishName": "Mulan Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/p4dfuWXS.png",
       "detailUrl": "https://wiki.bittopup.com/hok/154",
@@ -364,7 +364,7 @@
     },
     {
       "campId": 157,
-      "englishName": "Mai Shiranui",
+      "englishName": "Mai Shiranui Assassin /",
       "occupation": "Mid Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/4jaM0F19.png",
       "detailUrl": "https://wiki.bittopup.com/hok/157",
@@ -388,7 +388,7 @@
     },
     {
       "campId": 163,
-      "englishName": "Ukyo Tachibana",
+      "englishName": "Ukyo Tachibana Assassin /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/8e9WRFgL.png",
       "detailUrl": "https://wiki.bittopup.com/hok/163",
@@ -396,7 +396,7 @@
     },
     {
       "campId": 166,
-      "englishName": "Arthur",
+      "englishName": "Arthur Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/YTBrsBIg.png",
       "detailUrl": "https://wiki.bittopup.com/hok/166",
@@ -412,7 +412,7 @@
     },
     {
       "campId": 168,
-      "englishName": "Lapulapu",
+      "englishName": "Lapulapu Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/camp/admin/default/AuWJ7G0J.png",
       "detailUrl": "https://wiki.bittopup.com/hok/168",
@@ -436,7 +436,7 @@
     },
     {
       "campId": 171,
-      "englishName": "Zhang Fei",
+      "englishName": "Zhang Fei Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/w0QS7N1L.png",
       "detailUrl": "https://wiki.bittopup.com/hok/171",
@@ -468,7 +468,7 @@
     },
     {
       "campId": 175,
-      "englishName": "Kui",
+      "englishName": "Kui Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/wRGzV266.png",
       "detailUrl": "https://wiki.bittopup.com/hok/175",
@@ -508,7 +508,7 @@
     },
     {
       "campId": 180,
-      "englishName": "Nezha",
+      "englishName": "Nezha Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/WDh84DWg.png",
       "detailUrl": "https://wiki.bittopup.com/hok/180",
@@ -524,7 +524,7 @@
     },
     {
       "campId": 183,
-      "englishName": "Athena",
+      "englishName": "Athena Fighter /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/BEh6QC3Q.png",
       "detailUrl": "https://wiki.bittopup.com/hok/183",
@@ -540,7 +540,7 @@
     },
     {
       "campId": 187,
-      "englishName": "Donghuang",
+      "englishName": "Donghuang Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/PRcq49iS.png",
       "detailUrl": "https://wiki.bittopup.com/hok/187",
@@ -564,7 +564,7 @@
     },
     {
       "campId": 191,
-      "englishName": "Da Qiao",
+      "englishName": "Da Qiao Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/IEPtzR5z.png",
       "detailUrl": "https://wiki.bittopup.com/hok/191",
@@ -580,7 +580,7 @@
     },
     {
       "campId": 193,
-      "englishName": "Kaizer",
+      "englishName": "Kaizer Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/xUdtJiLO.png",
       "detailUrl": "https://wiki.bittopup.com/hok/193",
@@ -596,7 +596,7 @@
     },
     {
       "campId": 196,
-      "englishName": "Shouyue",
+      "englishName": "Shouyue Marksman /",
       "occupation": "Farm Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/4bUKKH66.png",
       "detailUrl": "https://wiki.bittopup.com/hok/196",
@@ -612,7 +612,7 @@
     },
     {
       "campId": 198,
-      "englishName": "Menki",
+      "englishName": "Menki Fighter /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/Ym7KcrIW.png",
       "detailUrl": "https://wiki.bittopup.com/hok/198",
@@ -644,7 +644,7 @@
     },
     {
       "campId": 503,
-      "englishName": "Biron",
+      "englishName": "Biron Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/F3A0JkoT.png",
       "detailUrl": "https://wiki.bittopup.com/hok/503",
@@ -692,7 +692,7 @@
     },
     {
       "campId": 509,
-      "englishName": "Dunshan",
+      "englishName": "Dunshan Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/oAi4jpSd.png",
       "detailUrl": "https://wiki.bittopup.com/hok/509",
@@ -700,7 +700,7 @@
     },
     {
       "campId": 510,
-      "englishName": "Sun Ce",
+      "englishName": "Sun Ce Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/Te1nmDGP.png",
       "detailUrl": "https://wiki.bittopup.com/hok/510",
@@ -708,7 +708,7 @@
     },
     {
       "campId": 513,
-      "englishName": "Shangguan",
+      "englishName": "Shangguan Mage /",
       "occupation": "Mid Lane",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/zyA68GFr.png",
       "detailUrl": "https://wiki.bittopup.com/hok/513",
@@ -748,7 +748,7 @@
     },
     {
       "campId": 522,
-      "englishName": "Yao",
+      "englishName": "Yao Fighter /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/xw0HrvxD.png",
       "detailUrl": "https://wiki.bittopup.com/hok/522",
@@ -772,7 +772,7 @@
     },
     {
       "campId": 528,
-      "englishName": "Lam",
+      "englishName": "Lam Assassin /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/02i6M2YK.png",
       "detailUrl": "https://wiki.bittopup.com/hok/528",
@@ -796,7 +796,7 @@
     },
     {
       "campId": 534,
-      "englishName": "Sakeer",
+      "englishName": "Sakeer Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/ionwVFtV.png",
       "detailUrl": "https://wiki.bittopup.com/hok/534",
@@ -812,7 +812,7 @@
     },
     {
       "campId": 537,
-      "englishName": "Devara",
+      "englishName": "Devara Fighter /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/camp/admin/default/MagzAk8i.png",
       "detailUrl": "https://wiki.bittopup.com/hok/537",
@@ -820,7 +820,7 @@
     },
     {
       "campId": 538,
-      "englishName": "Ying",
+      "englishName": "Ying Fighter /",
       "occupation": "Jungling",
       "imageUrl": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/diRuUQDV.png",
       "detailUrl": "https://wiki.bittopup.com/hok/538",
@@ -868,7 +868,7 @@
     },
     {
       "campId": 563,
-      "englishName": "Heino",
+      "englishName": "Heino Mage /",
       "occupation": "Mid Lane",
       "imageUrl": "https://camp.honorofkings.com/camp/admin/hero/head_128-128/YO6iwLAg.jpg",
       "detailUrl": "https://wiki.bittopup.com/hok/563",
@@ -884,7 +884,7 @@
     },
     {
       "campId": 577,
-      "englishName": "Dyadia",
+      "englishName": "Dyadia Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/camp/admin/hero/head_128-128/Qdvu6qgO.png",
       "detailUrl": "https://wiki.bittopup.com/hok/577",
@@ -892,7 +892,7 @@
     },
     {
       "campId": 581,
-      "englishName": "Flowborn (Tank)",
+      "englishName": "Flowborn (Tank) Tank /",
       "occupation": "Clash Lane",
       "imageUrl": "https://camp.honorofkings.com/camp/admin/hero/head_128-128/jbrX5mQc.jpeg",
       "detailUrl": "https://wiki.bittopup.com/hok/581",
@@ -924,7 +924,7 @@
     },
     {
       "campId": 585,
-      "englishName": "Flowborn (Roamer)",
+      "englishName": "Flowborn (Roamer) Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/camp/admin/default/umejTpUh.png",
       "detailUrl": "https://wiki.bittopup.com/hok/585",
@@ -948,7 +948,7 @@
     },
     {
       "campId": 640,
-      "englishName": "Annette",
+      "englishName": "Annette Support /",
       "occupation": "Roaming",
       "imageUrl": "https://camp.honorofkings.com/camp/admin/hero/head_128-128/49o0xBua.png",
       "detailUrl": "https://wiki.bittopup.com/hok/640",
@@ -956,9 +956,9 @@
     },
     {
       "campId": 646,
-      "englishName": "Butterfly",
+      "englishName": "Butterfly Fighter /",
       "occupation": "Jungling",
-      "imageUrl": "https://camp.honorofkings.com/camp/admin/hero/head_128-128/FPq2P4ew.png",
+      "imageUrl": "https://camp.honorofkings.com/camp/admin/default/8RgEv87D.png",
       "detailUrl": "https://wiki.bittopup.com/hok/646",
       "source": "bittopup"
     }
